@@ -1,1 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salauddin Gour — DevOps Engineer</title>
+<meta name="description" content="Salauddin Gour - DevOps and Cloud Engineering Portfolio">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;
+background:#faf9f4;
+color:#20211e;
+font-family:Arial,sans-serif;
+}
+header,main,footer{
+width:min(88%,1220px);
+margin:auto;
+}
+header,nav,footer{
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+header{
+min-height:90px;
+border-bottom:1px solid #cccac1;
+}
+nav{gap:30px}
+a{
+text-decoration:none;
+color:inherit;
+transition:.3s;
+}
+a:hover{color:#ec5924}
+.logo{
+font:bold 26px monospace;
+letter-spacing:-2px;
+}
+.orange{color:#ec5924}
+.hero{
+position:relative;
+padding:105px 0 115px;
+}
+.tag{
+font:13px monospace;
+letter-spacing:2px;
+text-transform:uppercase;
+}
+.tag:before{
+content:'';
+display:inline-block;
+width:9px;
+height:9px;
+border-radius:50%;
+background:#38865a;
+margin-right:10px;
+}
+h1{
+font-size:clamp(65px,8vw,118px);
+letter-spacing:-.07em;
+line-height:.95;
+margin:30px 0 22px;
+}
+h2{
+font-size:clamp(32px,3.6vw,54px);
+letter-spacing:-.05em;
+margin:0;
+}
+p{
+line-height:1.7;
+color:#565750;
+font-size:18px;
+}
+.hero p{max-width:470px}
+.actions,.links{
+display:flex;
+align-items:center;
+flex-wrap:wrap;
+gap:16px;
+margin-top:25px;
+}
+.btn{
+background:#22231f;
+color:white;
+padding:15px 22px;
+border-radius:8px;
+font-weight:600;
+}
+.btn:hover{
+background:#ec5924;
+color:white;
+}
+nav .btn{padding:12px 18px}
+canvas{
+position:absolute;
+width:55%;
+right:-4%;
+top:8%;
+height:84%;
+z-index:-1;
+}
+.section{
+padding:55px 0;
+border-top:1px solid #cccac1;
+}
+.project{
+padding:30px 0;
+border-bottom:1px solid #cccac1;
+}
+summary{
+cursor:pointer;
+display:flex;
+align-items:center;
+gap:20px;
+font-size:25px;
+font-weight:bold;
+letter-spacing:-.7px;
+}
+summary::-webkit-details-marker{display:none}
+summary:after{
+content:'+';
+margin-left:auto;
+font-weight:400;
+}
+details[open] summary:after{content:'−'}
+summary:hover{color:#ec5924}
+small{
+font:13px monospace;
+color:#d84b13;
+letter-spacing:1px;
+}
+.project p{max-width:800px}
+.links a{
+border:1px solid #bbb9b1;
+padding:12px 18px;
+border-radius:7px;
+font-size:14px;
+font-weight:bold;
+}
+.links a+a{
+background:#22231f;
+color:white;
+}
+.links a:hover{
+background:#ec5924;
+color:white;
+border-color:#ec5924;
+}
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+margin-top:30px;
+}
+.skills span{
+border:1px solid #d3d2cb;
+padding:12px 18px;
+border-radius:8px;
+background:#f3f2ed;
+font-size:15px;
+}
+.skills span:hover{
+border-color:#ec5924;
+color:#ec5924;
+}
+.contact{
+display:flex;
+flex-wrap:wrap;
+gap:40px;
+margin-top:35px;
+}
+.contact a{
+font-size:clamp(18px,2vw,28px);
+font-weight:600;
+overflow-wrap:anywhere;
+}
+.contact small{
+display:block;
+margin-bottom:12px;
+}
+footer{
+border-top:1px solid #cccac1;
+padding:30px 0;
+font-size:14px;
+}
+@media(max-width:800px){
+header{
+flex-direction:column;
+align-items:flex-start;
+padding:20px 0;
+gap:20px;
+}
+nav{
+width:100%;
+flex-wrap:wrap;
+gap:12px;
+font-size:13px;
+}
+nav .btn{padding:10px}
+.hero{
+padding:55px 0 20px;
+display:flex;
+flex-direction:column;
+}
+canvas{
+position:static;
+width:100%;
+height:auto;
+aspect-ratio:1.5;
+margin-top:20px;
+}
+h1{font-size:17vw}
+p{font-size:16px}
+summary{font-size:20px;gap:12px}
+.section{padding:35px 0}
+.actions{font-size:14px}
+}
+</style>
+</head>
+<body>
 
+<header>
+<a class="logo" href="#">SG<span class="orange">_</span></a>
+<nav>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="https://github.com/Salauddinnnn" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+<a href="https://www.linkedin.com/in/salauddinnnn" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+<a class="btn" href="#contact">Contact</a>
+</nav>
+</header>
+
+<main>
+<section class="hero">
+<span class="tag">Open to work</span>
+<h1>Salauddin<br>Gour<span class="orange">.</span></h1>
+<h2>DevOps Engineer</h2>
+<p>I build CI/CD pipelines, deploy containerized applications on AWS, and monitor infrastructure with Prometheus and Grafana.</p>
+
+<div class="actions">
+<a class="btn" href="#projects">View Projects ↓</a>
+<a href="https://github.com/Salauddinnnn" target="_blank" rel="noopener noreferrer">@Salauddinnnn ↗</a>
+</div>
+
+<canvas width="1200" height="960" aria-hidden="true"></canvas>
+</section>
+
+<section id="projects" class="section">
+<h2>Selected Projects</h2>
+
+<div class="project">
+<details open>
+<summary><small>01</small>AI Incident Response Platform</summary>
+<p>Developed an AI-powered incident response platform with JWT authentication and PostgreSQL. Deployed on AWS EC2 using Docker and Nginx.</p>
+<p>Python · Flask · PostgreSQL · Docker · AWS EC2 · Nginx · Prometheus · Grafana</p>
+</details>
+<div class="links">
+<a href="https://github.com/Salauddinnnn/AI-incident-response-platform" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+<a href="https://ai-incident-response-platform-1.onrender.com" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+</div>
+</div>
+
+<div class="project">
+<details>
+<summary><small>02</small>CapacityDiff</summary>
+<p>Built a pre-deployment infrastructure analysis platform to detect performance regressions, estimate capacity and project infrastructure costs. Automated pull request benchmarks using Locust and GitHub Actions.</p>
+<p>Detected a projected 787.5% infrastructure cost increase in a controlled benchmark.</p>
+<p>FastAPI · Docker · Kubernetes · AWS EC2 · Locust · GitHub Actions · Prometheus · Grafana</p>
+</details>
+<div class="links">
+<a href="https://github.com/Salauddinnnn/capacitydiff" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+<a href="http://54.92.206.162/analysis/2" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+</div>
+</div>
+
+<div class="project">
+<details>
+<summary><small>03</small>OpsPilot</summary>
+<p>Developed an AI-powered incident management platform with JWT authentication. Automated deployment to AWS EC2 using Docker and GitHub Actions.</p>
+<p>FastAPI · React · PostgreSQL · Docker · AWS EC2 · GitHub Actions</p>
+</details>
+<div class="links">
+<a href="https://github.com/Salauddinnnn/opspilot" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+<a href="http://34.226.211.248/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+</div>
+</div>
+
+<div class="project">
+<details>
+<summary><small>04</small>Cloud-Based Student Project Submission System</summary>
+<p>Developed a cloud-based submission portal with Google OAuth, role-based access and AWS S3 file storage. Deployed on Render.</p>
+<p>Flask · Google OAuth · AWS S3 · SQLite · Render</p>
+</details>
+<div class="links">
+<a href="https://github.com/Salauddinnnn/projectsubmit" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+<a href="https://projectsubmitt.onrender.com" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+</div>
+</div>
+
+<div class="project">
+<details>
+<summary><small>05</small>Automated Job Tracker</summary>
+<p>Automated remote job collection, SQLite storage and daily email reporting using Python and scheduled GitHub Actions workflows.</p>
+<p>Python · SQLite · GitHub Actions</p>
+</details>
+<div class="links">
+<a href="https://github.com/Salauddinnnn/job_tracker" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+</div>
+</div>
+</section>
+
+<section class="section" id="skills">
+<h2>Technical Skills</h2>
+<div class="skills">
+<span>Linux</span>
+<span>AWS EC2</span>
+<span>AWS S3</span>
+<span>Docker</span>
+<span>Docker Compose</span>
+<span>Kubernetes</span>
+<span>Minikube</span>
+<span>Nginx</span>
+<span>Git</span>
+<span>GitHub Actions</span>
+<span>Python</span>
+<span>FastAPI</span>
+<span>Prometheus</span>
+<span>Grafana</span>
+<span>Locust</span>
+<span>Pytest</span>
+<span>PostgreSQL</span>
+<span>MongoDB</span>
+<span>SQLite</span>
+<span>Networking</span>
+</div>
+</section>
+
+<section class="section" id="contact">
+<h2>Get in Touch<span class="orange">.</span></h2>
+<p>Open to DevOps, Cloud Engineering and Infrastructure opportunities.</p>
+<div class="contact">
+<a href="tel:+917505921913">
+<small>PHONE</small>
++91 7505921913
+</a>
+<a href="mailto:goursalauddin@gmail.com">
+<small>EMAIL</small>
+goursalauddin@gmail.com
+</a>
+</div>
+</section>
+</main>
+
+<footer>
+<span>© 2026 Salauddin Gour</span>
+<a href="#">Back to top ↑</a>
+</footer>
+
+<script>
+const c=document.querySelector('canvas');
+const g=c.getContext('2d');
+const {sin,exp}=Math;
+
+g.scale(2,2);
+g.fillStyle='#ff6228';
+g.beginPath();
+g.arc(355,179,125,0,7);
+g.fill();
+g.strokeStyle='#282b25';
+g.lineWidth=.72;
+
+function point(j,k){
+let t=j/68,x=k*5;
+let h=(a,b)=>exp(-(((x-a)/b)**2));
+return [
+x,
+294+t*162-(1-t**1.6)*(
+155*h(224+145*t,73)+
+72*h(133,51)+
+100*h(503-96*t,78)+
+14*sin(x/32+t*10)+
+7*sin(x/15+t*8)
+)+14*sin(x/66+t*9)
+];
+}
+
+for(let j=1;j<=68;j++){
+g.beginPath();
+for(let k=0;k<=120;k++)
+g.lineTo(...point(j,k));
+for(let k=120;k>=0;k--)
+g.lineTo(...point(j-1,k));
+g.closePath();
+g.fillStyle='#faf9f4';
+g.fill();
+g.stroke();
+g.beginPath();
+for(let k=0;k<=120;k+=2){
+g.moveTo(...point(j,k));
+g.lineTo(...point(j-1,k));
+}
+g.stroke();
+}
+
+g.globalCompositeOperation='destination-in';
+for(let [x,y] of [[600,0],[0,480]]){
+let f=g.createLinearGradient(0,0,x,y);
+[0,.12,.88,1].forEach((v,i)=>
+f.addColorStop(v,i==0||i==3?'transparent':'black')
+);
+g.fillStyle=f;
+g.fillRect(0,0,600,480);
+}
+</script>
+</body>
+</html>
